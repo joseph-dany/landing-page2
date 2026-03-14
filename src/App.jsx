@@ -213,15 +213,15 @@ const Stats = () => (
 
 const testimonials = [
   {
-    name: "Alex Morgan",
+    name: "Joseph",
     text: "This platform solved our production bug in minutes!"
   },
   {
-    name: "Priya Sharma",
+    name: "Raghu",
     text: "Amazing engineers and extremely fast support."
   },
   {
-    name: "Daniel Kim",
+    name: "Daniel ",
     text: "Best place to solve complex infrastructure problems."
   }
 ];
